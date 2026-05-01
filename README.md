@@ -1,8 +1,9 @@
-```Bash
-# Respberry-Pi-Learning-blog
+Respberry-Pi-Learning-blog
 The record of the process of learning Respberry Pi
 
-#1.Problem:When directly connected via an Ethernet cable, the green light on the network port does not light up.
+Problem1.When directly connected via an Ethernet cable, the green light on the network port does not light up.
+
+```text  
   Solution process:
     1. Check the power connection.
     2. Check the status of each network port on the computer via the Control Panel (found that only the Wi-Fi connection is active).
